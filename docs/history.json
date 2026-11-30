@@ -95390,5 +95390,145 @@
     "timestamp": "2026-11-30T13:42:50.975384Z",
     "x": 39,
     "y": 232
+  },
+  {
+    "agent": 1,
+    "canvas_hash": "176fa945ee0050e6",
+    "color_adjusted": true,
+    "model_rgb": [
+      0,
+      0,
+      0
+    ],
+    "model_selected_cell": [
+      13,
+      15
+    ],
+    "placement_cell": [
+      4,
+      6
+    ],
+    "previous_rgb": null,
+    "rgb": [
+      0,
+      0,
+      32
+    ],
+    "run": "20261130T141945Z",
+    "source": "model-answer",
+    "step": 4076,
+    "timestamp": "2026-11-30T14:20:12.919091Z",
+    "x": 72,
+    "y": 103
+  },
+  {
+    "agent": 2,
+    "canvas_hash": "4eb0f2fb3da01767",
+    "color_adjusted": false,
+    "model_rgb": null,
+    "model_selected_cell": null,
+    "placement_cell": null,
+    "previous_rgb": null,
+    "rgb": [
+      49,
+      196,
+      218
+    ],
+    "run": "20261130T141945Z",
+    "source": "fallback: model did not contain a repairable pixel decision",
+    "step": 4077,
+    "timestamp": "2026-11-30T14:20:38.169797Z",
+    "x": 160,
+    "y": 241
+  },
+  {
+    "agent": 3,
+    "canvas_hash": "251eb9e921cf07d5",
+    "color_adjusted": false,
+    "model_rgb": [
+      0,
+      0,
+      0
+    ],
+    "model_selected_cell": [
+      10,
+      15
+    ],
+    "placement_cell": [
+      2,
+      15
+    ],
+    "previous_rgb": null,
+    "rgb": [
+      0,
+      0,
+      0
+    ],
+    "run": "20261130T141945Z",
+    "source": "model-answer",
+    "step": 4078,
+    "timestamp": "2026-11-30T14:21:04.905228Z",
+    "x": 41,
+    "y": 248
+  },
+  {
+    "agent": 4,
+    "canvas_hash": "d885789849e70886",
+    "color_adjusted": true,
+    "model_rgb": [
+      0,
+      0,
+      0
+    ],
+    "model_selected_cell": [
+      0,
+      1
+    ],
+    "placement_cell": [
+      1,
+      5
+    ],
+    "previous_rgb": null,
+    "rgb": [
+      0,
+      16,
+      0
+    ],
+    "run": "20261130T141945Z",
+    "source": "model-answer",
+    "step": 4079,
+    "timestamp": "2026-11-30T14:21:31.491489Z",
+    "x": 24,
+    "y": 86
+  },
+  {
+    "agent": 5,
+    "canvas_hash": "f374a8945f53b23d",
+    "color_adjusted": false,
+    "model_rgb": [
+      0,
+      0,
+      0
+    ],
+    "model_selected_cell": [
+      15,
+      14
+    ],
+    "placement_cell": [
+      13,
+      6
+    ],
+    "previous_rgb": null,
+    "rgb": [
+      0,
+      0,
+      0
+    ],
+    "run": "20261130T141945Z",
+    "source": "model-answer",
+    "step": 4080,
+    "timestamp": "2026-11-30T14:21:58.196003Z",
+    "x": 215,
+    "y": 104
   }
 ]
