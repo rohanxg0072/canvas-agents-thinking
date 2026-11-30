@@ -2996,8 +2996,10 @@
 <rect x="38" y="71" width="1" height="1" fill="#200000"/>
 <rect x="38" y="72" width="1" height="1" fill="#002000"/>
 <rect x="38" y="74" width="1" height="1" fill="#ecdcf6"/>
+<rect x="39" y="120" width="1" height="1" fill="#000000"/>
 <rect x="39" y="230" width="1" height="1" fill="#28559e"/>
 <rect x="39" y="24" width="1" height="1" fill="#001000"/>
+<rect x="39" y="248" width="1" height="1" fill="#000020"/>
 <rect x="39" y="55" width="1" height="1" fill="#001000"/>
 <rect x="39" y="56" width="1" height="1" fill="#100010"/>
 <rect x="39" y="57" width="1" height="1" fill="#001000"/>
@@ -3017,6 +3019,7 @@
 <rect x="40" y="0" width="1" height="1" fill="#001010"/>
 <rect x="40" y="119" width="1" height="1" fill="#000000"/>
 <rect x="40" y="120" width="1" height="1" fill="#000000"/>
+<rect x="40" y="136" width="1" height="1" fill="#000010"/>
 <rect x="40" y="138" width="1" height="1" fill="#28cfcc"/>
 <rect x="40" y="152" width="1" height="1" fill="#000000"/>
 <rect x="40" y="16" width="1" height="1" fill="#101000"/>
@@ -3175,9 +3178,11 @@
 <rect x="55" y="89" width="1" height="1" fill="#100000"/>
 <rect x="56" y="0" width="1" height="1" fill="#000000"/>
 <rect x="56" y="1" width="1" height="1" fill="#002000"/>
+<rect x="56" y="101" width="1" height="1" fill="#000000"/>
 <rect x="56" y="102" width="1" height="1" fill="#200000"/>
 <rect x="56" y="103" width="1" height="1" fill="#002000"/>
 <rect x="56" y="104" width="1" height="1" fill="#001000"/>
+<rect x="56" y="119" width="1" height="1" fill="#200000"/>
 <rect x="56" y="12" width="1" height="1" fill="#80e456"/>
 <rect x="56" y="120" width="1" height="1" fill="#000020"/>
 <rect x="56" y="130" width="1" height="1" fill="#000000"/>
