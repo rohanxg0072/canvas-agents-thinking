@@ -97,6 +97,7 @@
 <rect x="103" y="240" width="1" height="1" fill="#001000"/>
 <rect x="103" y="255" width="1" height="1" fill="#002000"/>
 <rect x="103" y="47" width="1" height="1" fill="#000000"/>
+<rect x="103" y="48" width="1" height="1" fill="#001000"/>
 <rect x="103" y="56" width="1" height="1" fill="#000000"/>
 <rect x="103" y="57" width="1" height="1" fill="#200000"/>
 <rect x="103" y="64" width="1" height="1" fill="#002020"/>
@@ -248,10 +249,12 @@
 <rect x="111" y="247" width="1" height="1" fill="#200000"/>
 <rect x="111" y="255" width="1" height="1" fill="#000010"/>
 <rect x="111" y="32" width="1" height="1" fill="#200000"/>
+<rect x="111" y="43" width="1" height="1" fill="#100000"/>
 <rect x="111" y="44" width="1" height="1" fill="#000000"/>
 <rect x="111" y="45" width="1" height="1" fill="#100000"/>
 <rect x="111" y="46" width="1" height="1" fill="#000000"/>
 <rect x="111" y="47" width="1" height="1" fill="#000030"/>
+<rect x="111" y="62" width="1" height="1" fill="#000010"/>
 <rect x="111" y="63" width="1" height="1" fill="#002000"/>
 <rect x="111" y="88" width="1" height="1" fill="#42c4b8"/>
 <rect x="111" y="96" width="1" height="1" fill="#100000"/>
@@ -3222,6 +3225,7 @@
 <rect x="25" y="104" width="1" height="1" fill="#000020"/>
 <rect x="25" y="119" width="1" height="1" fill="#000010"/>
 <rect x="25" y="120" width="1" height="1" fill="#100000"/>
+<rect x="25" y="121" width="1" height="1" fill="#200000"/>
 <rect x="25" y="135" width="1" height="1" fill="#100000"/>
 <rect x="25" y="136" width="1" height="1" fill="#002000"/>
 <rect x="25" y="137" width="1" height="1" fill="#100000"/>
@@ -4122,6 +4126,7 @@
 <rect x="79" y="53" width="1" height="1" fill="#100000"/>
 <rect x="79" y="54" width="1" height="1" fill="#001010"/>
 <rect x="8" y="0" width="1" height="1" fill="#ffffff"/>
+<rect x="8" y="102" width="1" height="1" fill="#000020"/>
 <rect x="8" y="103" width="1" height="1" fill="#001000"/>
 <rect x="8" y="104" width="1" height="1" fill="#000000"/>
 <rect x="8" y="105" width="1" height="1" fill="#001000"/>
