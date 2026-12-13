@@ -40,11 +40,13 @@
 <rect x="0" y="223" width="1" height="1" fill="#002000"/>
 <rect x="0" y="228" width="1" height="1" fill="#000020"/>
 <rect x="0" y="230" width="1" height="1" fill="#002020"/>
+<rect x="0" y="234" width="1" height="1" fill="#002000"/>
 <rect x="0" y="239" width="1" height="1" fill="#001030"/>
 <rect x="0" y="240" width="1" height="1" fill="#000020"/>
 <rect x="0" y="244" width="1" height="1" fill="#000000"/>
 <rect x="0" y="247" width="1" height="1" fill="#000010"/>
 <rect x="0" y="248" width="1" height="1" fill="#003000"/>
+<rect x="0" y="29" width="1" height="1" fill="#000020"/>
 <rect x="0" y="30" width="1" height="1" fill="#200000"/>
 <rect x="0" y="31" width="1" height="1" fill="#140000"/>
 <rect x="0" y="32" width="1" height="1" fill="#001010"/>
@@ -56,6 +58,7 @@
 <rect x="1" y="0" width="1" height="1" fill="#ff0000"/>
 <rect x="1" y="112" width="1" height="1" fill="#100010"/>
 <rect x="1" y="124" width="1" height="1" fill="#7dfa30"/>
+<rect x="1" y="16" width="1" height="1" fill="#000010"/>
 <rect x="1" y="219" width="1" height="1" fill="#179cd3"/>
 <rect x="1" y="237" width="1" height="1" fill="#d54e74"/>
 <rect x="1" y="31" width="1" height="1" fill="#002030"/>
@@ -261,6 +264,7 @@
 <rect x="11" y="217" width="1" height="1" fill="#040110"/>
 <rect x="11" y="23" width="1" height="1" fill="#4edde9"/>
 <rect x="11" y="231" width="1" height="1" fill="#100020"/>
+<rect x="11" y="234" width="1" height="1" fill="#100000"/>
 <rect x="11" y="239" width="1" height="1" fill="#100000"/>
 <rect x="11" y="240" width="1" height="1" fill="#000010"/>
 <rect x="11" y="247" width="1" height="1" fill="#000010"/>
@@ -1555,6 +1559,7 @@
 <rect x="15" y="15" width="1" height="1" fill="#ff0000"/>
 <rect x="15" y="159" width="1" height="1" fill="#100000"/>
 <rect x="15" y="16" width="1" height="1" fill="#100000"/>
+<rect x="15" y="17" width="1" height="1" fill="#001000"/>
 <rect x="15" y="183" width="1" height="1" fill="#100020"/>
 <rect x="15" y="184" width="1" height="1" fill="#001030"/>
 <rect x="15" y="215" width="1" height="1" fill="#000000"/>
