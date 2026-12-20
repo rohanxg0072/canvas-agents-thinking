@@ -166594,5 +166594,125 @@
     "timestamp": "2026-12-20T21:22:14.376104Z",
     "x": 143,
     "y": 240
+  },
+  {
+    "agent": 1,
+    "canvas_hash": "9ba9103e80ef055f",
+    "color_adjusted": true,
+    "model_rgb": [
+      0,
+      0,
+      0
+    ],
+    "model_selected_cell": [
+      0,
+      1
+    ],
+    "placement_cell": [
+      0,
+      0
+    ],
+    "previous_rgb": null,
+    "rgb": [
+      0,
+      0,
+      32
+    ],
+    "run": "20261220T221927Z",
+    "source": "model-answer",
+    "step": 6506,
+    "timestamp": "2026-12-20T22:19:54.517651Z",
+    "x": 7,
+    "y": 6
+  },
+  {
+    "agent": 2,
+    "canvas_hash": "9f07f9477071786f",
+    "color_adjusted": false,
+    "model_rgb": null,
+    "model_selected_cell": null,
+    "placement_cell": null,
+    "previous_rgb": null,
+    "rgb": [
+      177,
+      204,
+      135
+    ],
+    "run": "20261220T221927Z",
+    "source": "fallback: model did not contain a repairable pixel decision",
+    "step": 6507,
+    "timestamp": "2026-12-20T22:20:20.197327Z",
+    "x": 165,
+    "y": 16
+  },
+  {
+    "agent": 3,
+    "canvas_hash": "23889d8acf15ed35",
+    "color_adjusted": false,
+    "model_rgb": null,
+    "model_selected_cell": null,
+    "placement_cell": null,
+    "previous_rgb": null,
+    "rgb": [
+      151,
+      234,
+      50
+    ],
+    "run": "20261220T221927Z",
+    "source": "fallback: model did not contain a repairable pixel decision",
+    "step": 6508,
+    "timestamp": "2026-12-20T22:20:45.934003Z",
+    "x": 14,
+    "y": 126
+  },
+  {
+    "agent": 4,
+    "canvas_hash": "a05333960470bab5",
+    "color_adjusted": true,
+    "model_rgb": [
+      0,
+      0,
+      0
+    ],
+    "model_selected_cell": [
+      0,
+      5
+    ],
+    "placement_cell": [
+      0,
+      5
+    ],
+    "previous_rgb": null,
+    "rgb": [
+      0,
+      32,
+      0
+    ],
+    "run": "20261220T221927Z",
+    "source": "model-answer",
+    "step": 6509,
+    "timestamp": "2026-12-20T22:21:12.765068Z",
+    "x": 12,
+    "y": 82
+  },
+  {
+    "agent": 5,
+    "canvas_hash": "0e290d693202f166",
+    "color_adjusted": false,
+    "model_rgb": null,
+    "model_selected_cell": null,
+    "placement_cell": null,
+    "previous_rgb": null,
+    "rgb": [
+      88,
+      21,
+      210
+    ],
+    "run": "20261220T221927Z",
+    "source": "fallback: model did not contain a repairable pixel decision",
+    "step": 6510,
+    "timestamp": "2026-12-20T22:21:38.441496Z",
+    "x": 250,
+    "y": 125
   }
 ]
