@@ -2902,6 +2902,7 @@
 <rect x="168" y="168" width="1" height="1" fill="#7ddda0"/>
 <rect x="168" y="169" width="1" height="1" fill="#353700"/>
 <rect x="168" y="170" width="1" height="1" fill="#001000"/>
+<rect x="168" y="171" width="1" height="1" fill="#000010"/>
 <rect x="168" y="175" width="1" height="1" fill="#000000"/>
 <rect x="168" y="183" width="1" height="1" fill="#000010"/>
 <rect x="168" y="184" width="1" height="1" fill="#769003"/>
@@ -3334,6 +3335,7 @@
 <rect x="183" y="248" width="1" height="1" fill="#000010"/>
 <rect x="183" y="249" width="1" height="1" fill="#000020"/>
 <rect x="183" y="250" width="1" height="1" fill="#200000"/>
+<rect x="183" y="251" width="1" height="1" fill="#001010"/>
 <rect x="183" y="255" width="1" height="1" fill="#833c3f"/>
 <rect x="183" y="31" width="1" height="1" fill="#984b3c"/>
 <rect x="183" y="40" width="1" height="1" fill="#1f0010"/>
@@ -5875,6 +5877,7 @@
 <rect x="28" y="143" width="1" height="1" fill="#cb277b"/>
 <rect x="28" y="185" width="1" height="1" fill="#620e28"/>
 <rect x="28" y="240" width="1" height="1" fill="#7541b1"/>
+<rect x="28" y="55" width="1" height="1" fill="#b19ba7"/>
 <rect x="29" y="30" width="1" height="1" fill="#a84b4c"/>
 <rect x="3" y="0" width="1" height="1" fill="#ff0000"/>
 <rect x="3" y="16" width="1" height="1" fill="#002000"/>
@@ -6066,6 +6069,7 @@
 <rect x="39" y="199" width="1" height="1" fill="#001000"/>
 <rect x="39" y="200" width="1" height="1" fill="#002000"/>
 <rect x="39" y="201" width="1" height="1" fill="#002000"/>
+<rect x="39" y="21" width="1" height="1" fill="#000020"/>
 <rect x="39" y="215" width="1" height="1" fill="#000000"/>
 <rect x="39" y="216" width="1" height="1" fill="#200000"/>
 <rect x="39" y="217" width="1" height="1" fill="#200000"/>
@@ -6387,6 +6391,7 @@
 <rect x="54" y="200" width="1" height="1" fill="#200000"/>
 <rect x="54" y="201" width="1" height="1" fill="#001000"/>
 <rect x="54" y="223" width="1" height="1" fill="#9f72b5"/>
+<rect x="54" y="224" width="1" height="1" fill="#7c06cb"/>
 <rect x="54" y="232" width="1" height="1" fill="#000000"/>
 <rect x="54" y="255" width="1" height="1" fill="#001000"/>
 <rect x="54" y="32" width="1" height="1" fill="#bd26be"/>
